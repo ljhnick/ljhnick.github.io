@@ -14,14 +14,74 @@ import { SITE } from "../consts";
     <h1 class="text-xl font-medium text-[color:var(--fg)] leading-tight">
       Jiahao Nick Li
     </h1>
-    <ul
-      class="mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-sm muted"
-    >
-      <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
-      <li aria-hidden="true">·</li>
-      <li><a href={SITE.scholar} target="_blank" rel="noopener">scholar</a></li>
-      <li aria-hidden="true">·</li>
-      <li><a href={SITE.cvPdf}>cv</a></li>
+    <ul class="mt-2 flex flex-wrap items-center gap-x-3.5 gap-y-1">
+      <li>
+        <a
+          href={`mailto:${SITE.email}`}
+          aria-label="Email"
+          title="Email"
+          class="icon-link"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a
+          href={SITE.scholar}
+          target="_blank"
+          rel="noopener"
+          aria-label="Google Scholar"
+          title="Google Scholar"
+          class="icon-link"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path>
+            <path d="M22 10v6"></path>
+            <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a
+          href={SITE.linkedin}
+          target="_blank"
+          rel="noopener"
+          aria-label="LinkedIn"
+          title="LinkedIn"
+          class="icon-link"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect width="4" height="12" x="2" y="9"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a href={SITE.cvPdf} aria-label="CV" title="CV" class="icon-link">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"></path>
+            <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+            <path d="M10 9H8"></path>
+            <path d="M16 13H8"></path>
+            <path d="M16 17H8"></path>
+          </svg>
+        </a>
+      </li>
     </ul>
   </div>
 </div>
+
+<style>
+  .icon-link {
+    display: inline-flex;
+    color: var(--muted, #777);
+    transition: color 0.15s ease;
+  }
+  .icon-link:hover {
+    color: var(--fg);
+  }
+</style>

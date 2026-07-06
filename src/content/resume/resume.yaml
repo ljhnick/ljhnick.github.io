@@ -21,32 +21,32 @@ contacts:
 sections:
   - title: About
     text: >-
-      I lead engineering and infrastructure at Physion Labs, where we build critics for world models (see our recent [blog posts](https://physionlabs.ai/blog)). I now focus mainly on efficient training and inference, with earlier experience building agents.
+      I lead engineering and infrastructure at Physion Labs focusing on efficient training and inference. Previously I had experience in building end-to-end agent harness.
 
   - title: Experience
     entries:
       - org: "Physion Labs"
         title: "Founding Member of Technical Staff"
-        date: "2026 Apr – Present"
+        date: "2026 Apr - Present"
         bullets:
           - "Engineering lead for the **Galileo** series of world-critic models (training/inference/data infra)."
 
       - org: "Altar"
         title: "Founding Engineer"
-        date: "2025 Jan – 2026 Apr"
+        date: "2025 Jan - 2026 Apr"
         bullets:
           - "Built and own **Altards**, a general-purpose internal agent with company-wide context, from analyzing user data to handle linear tickets and create PRs (an early, internally-adopted analog to [Claude Tag](https://www.anthropic.com/news/introducing-claude-tag))."
           - "Engineering and ML lead for our agent products, including a creativity-support agent and a live meeting assistant."
 
       - org: "Apple"
         title: "Software Engineer"
-        date: "2024 Jul – 2025 Jan"
+        date: "2024 Jul - 2025 Jan"
         bullets:
-          - "Internal tooling for machine learning workflows"
+          - "Internal tooling for machine learning workflows."
 
       - org: "Meta Reality Labs"
         title: "Research Scientist Intern"
-        date: "2022 Dec – 2023 Apr"
+        date: "2022 Dec - 2023 Apr"
         bullets:
           - "Research on a wearable AI agent for proactive suggestions ([OmniActions](https://dl.acm.org/doi/10.1145/3613904.3642068), CHI 2024)."
 

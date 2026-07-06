@@ -6,6 +6,7 @@ export const SITE = {
   author: "Jiahao Nick Li",
   email: "jiahaoli@physionlabs.ai",
   scholar: "https://scholar.google.com/citations?user=NktGUFUAAAAJ&hl=en",
+  linkedin: "https://www.linkedin.com/in/jiahao-nick-li-2b7a04125/",
   cvPdf: "/resume",
   gaId: "G-X8LTNRG2GY",
 };
