@@ -2,11 +2,10 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Profile from "../components/Profile.astro";
-import PublicationCard from "../components/PublicationCard.astro";
+import AuthorList from "../components/AuthorList.astro";
 import { Content as About } from "../content/about.md";
 
-const allPubs = await getCollection("publications");
-const selected = allPubs
+const selected = (await getCollection("publications"))
   .filter((p) => p.data.selected)
   .sort((a, b) => a.data.importance - b.data.importance);
 ---
@@ -14,21 +13,35 @@ const selected = allPubs
 <BaseLayout>
   <Profile />
 
-  <section class="prose-bio mb-14">
+  <section class="prose-bio mt-12 text-[16px]">
     <About />
   </section>
 
-  <section>
-    <p class="text-sm muted mb-4 leading-relaxed">
-      During my Ph.D., I focused on HCI research. My research interest is
-      proactive assistance on egocentric wearables. Check out all my
-      publications <a href="/publications">here</a>.
-    </p>
-    <h2 class="text-xs muted uppercase tracking-wider mb-3">
+  <section class="mt-12">
+    <h2 class="text-[11px] font-medium uppercase tracking-[0.14em] muted mb-2">
       Selected publications
     </h2>
-    <div>
-      {selected.map((pub) => <PublicationCard pub={pub} />)}
-    </div>
+    <ul>
+      {
+        selected.map((p) => (
+          <li class="row py-3">
+            <a href={p.data.website ?? p.data.doi ?? p.data.pdf} class="font-medium text-[color:var(--fg)]">
+              {p.data.title}
+            </a>
+            <div class="mt-0.5">
+              <AuthorList authors={p.data.authors} />
+            </div>
+            <div class="text-sm muted">{p.data.venue}{p.data.award && ` · ${p.data.award}`}</div>
+          </li>
+        ))
+      }
+    </ul>
+    <a href="/publications" class="inline-block mt-3 text-sm muted">All publications →</a>
   </section>
 </BaseLayout>
+
+<style>
+  .row + .row {
+    border-top: 1px solid var(--border);
+  }
+</style>

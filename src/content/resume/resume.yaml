@@ -10,7 +10,7 @@
 # ============================================================
 
 name: Jiahao Nick Li
-role: "Member of Technical Staff, Physion Labs"
+role: "Founding Member of Technical Staff, Physion Labs"
 
 contacts:
   - { label: "jiahaoli@physionlabs.ai", href: "mailto:jiahaoli@physionlabs.ai" }
@@ -21,7 +21,7 @@ contacts:
 sections:
   - title: About
     text: >-
-      I lead engineering and infrastructure at Physion Labs focusing on efficient training and inference. Previously I had experience in building end-to-end agent harness.
+      I lead engineering at Physion Labs, where we build next-generation AI infrastructure and advance model intelligence. Previously I built end-to-end agent harnesses.
 
   - title: Experience
     entries:
@@ -29,14 +29,16 @@ sections:
         title: "Founding Member of Technical Staff"
         date: "2026 Apr - Present"
         bullets:
-          - "Engineering lead for the **Galileo** series of world-critic models (training/inference/data infra)."
+          - "Lead engineering across the company."
+          - "Co-develop **[NexTron](https://physionlabs.ai/blog/nextron)**, our in-house training backend engine: a new, RAM-centric paradigm for training engines with world-leading training efficiency, from pre-training to post-training."
+          - "Own **[NexCloud](https://physionlabs.ai/nexcloud)** end to end, our post-training platform as a service: full-parameter and LoRA fine-tuning of open models up to 2.8T parameters, plus serverless inference."
+          - "Built our inference and model-hosting infrastructure."
 
       - org: "Altar"
         title: "Founding Engineer"
         date: "2025 Jan - 2026 Apr"
         bullets:
-          - "Built and own **Altards**, a general-purpose internal agent with company-wide context, from analyzing user data to handle linear tickets and create PRs (an early, internally-adopted analog to [Claude Tag](https://www.anthropic.com/news/introducing-claude-tag))."
-          - "Engineering and ML lead for our agent products, including a creativity-support agent and a live meeting assistant."
+          - "Led engineering and ML research for our agent products."
 
       - org: "Apple"
         title: "Software Engineer"

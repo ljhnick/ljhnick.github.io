@@ -1,7 +1,7 @@
 export const SITE = {
   title: "Jiahao Nick Li",
   description:
-    "Jiahao Nick Li — HCI researcher and founding engineer at Altar. Research on Human-AI Interaction and Wearable AI Assistance.",
+    "Jiahao Nick Li — founding member of technical staff at Physion Labs, working on AI training and inference infrastructure.",
   url: "https://jiahaoli.net",
   author: "Jiahao Nick Li",
   email: "jiahaoli@physionlabs.ai",
