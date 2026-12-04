@@ -2,7 +2,7 @@ I am a founding member of technical staff at [Physion Labs](https://physionlabs.
 
 I work on [NexTron](https://physionlabs.ai/blog/nextron), our in-house training backend engine. NexTron introduces a new, RAM-centric paradigm for training engines and achieves world-leading training efficiency, from pre-training to post-training.
 
-I also own [NexCloud](https://physionlabs.ai/nexcloud), our post-training platform as a service, and oversee our inference and model hosting.
+I also built [NexCloud](https://physionlabs.ai/nexcloud), our post-training platform as a service, and oversee our inference and model hosting.
 
 During my Ph.D. at UCLA, I did HCI research on proactive AI assistance for egocentric wearables. See my [publications](/publications) for details.
 <!-- 

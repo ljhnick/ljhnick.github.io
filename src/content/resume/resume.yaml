@@ -31,7 +31,7 @@ sections:
         bullets:
           - "Lead engineering across the company."
           - "Co-develop **[NexTron](https://physionlabs.ai/blog/nextron)**, our in-house training backend engine: a new, RAM-centric paradigm for training engines with world-leading training efficiency, from pre-training to post-training."
-          - "Own **[NexCloud](https://physionlabs.ai/nexcloud)** end to end, our post-training platform as a service: full-parameter and LoRA fine-tuning of open models up to 2.8T parameters, plus serverless inference."
+          - "Built **[NexCloud](https://physionlabs.ai/nexcloud)**, our post-training platform as a service: full-parameter and LoRA fine-tuning of open models up to 2.8T parameters, plus serverless inference."
           - "Built our inference and model-hosting infrastructure."
 
       - org: "Altar"
